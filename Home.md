@@ -11,7 +11,7 @@ There are several ways to do so. The first and easiest way to try them out is vi
 > 2. Right-click menu > inspect
 > 3. The keyboard shortcut Ctrl + Shift + J 
 
-Another option to run endpoints is to include them in scripts/code that can run from a [mousehunt url](https://www.mousehuntgame.com) typically installed with the browser extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+Another option to run endpoints is to include them in scripts/code that can run from a [mousehunt url](https://www.mousehuntgame.com) typically installed with the browser extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Here you can find a [userscript template](https://github.com/WardenSlayer/Mousehunt-UserScripts/blob/master/MH%20UserScript%20Template) to start creating your own scripts for MH.
 
 ### What endpoints are available?
 Check out the [Knowledgebase page](https://github.com/WardenSlayer/Mousehunt-UserScripts/wiki/Knowledgebase) for a list
