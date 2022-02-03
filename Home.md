@@ -14,4 +14,4 @@ There are several ways to do so. The first and easiest way to try them out is vi
 Another option to run endpoints is to include them in scripts/code that can run from a [mousehunt url](https://www.mousehuntgame.com) typically installed with the browser extension [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 
 ### What endpoints are available?
-Check out the Knowledgebase page for a list
+Check out the [Knowledgebase page](https://github.com/WardenSlayer/Mousehunt-UserScripts/wiki/Knowledgebase) for a list
